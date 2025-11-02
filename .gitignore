@@ -1,0 +1,34 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore sensitive files
+.env
+config.php
+ExerciseData.txt
+
+# Ignore dependencies (optional, for future use with Composer)
+vendor/
+composer.lock
+
+# Ignore logs and cache
+*.log
+cache/
+logs/
+session/
+
+# Ignore editor and OS files
+.idea/
+.vscode/
+
+# Ignore temporary and backup files
+*.bak
+*.tmp
+*.swp
+
+# Ignore uploads (optional, if you add file uploads later)
+uploads/
+
+# Ignore testing/output files (optional, if you create any)
+test_output/
+*.out
